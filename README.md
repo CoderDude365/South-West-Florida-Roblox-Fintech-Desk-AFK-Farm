@@ -1,6 +1,8 @@
-# FinTech Desk
+# FinTech Desk — Southwest Florida Roblox AFK FinTech Farm
 
-**Version 2.1 · Publish** — an external Windows desktop utility for the FinTech workstation in Southwest Florida on Roblox.
+**Version 2.1 · Publish** — external FinTech desk automation and an in-game earnings tracker for Southwest Florida (SWFL) on Roblox.
+
+Looking for a Southwest Florida AFK money farm or a FinTech macro similar to TinyTask? FinTech Desk provides screen-based task assistance, local AI question recognition, and a session dashboard that tracks estimated wages, detected task rewards and rank changes. Designed for calibrated FinTech workstations; use automation only where authorized.
 
 **External automation — no Roblox process injection.** FinTech Desk runs as a separate application outside Roblox. It reads visible screen content using OCR and sends keyboard and mouse input through Windows, similar to a desktop macro tool such as TinyTask. Unlike a fixed recorded macro, FinTech Desk can recognize on-screen prompts and track session earnings. It does not inject code into Roblox, read or modify Roblox process memory, or alter game files. External operation does not guarantee compliance with Roblox or game rules; use only where automation is authorized.
 
@@ -10,11 +12,21 @@ FinTech Desk combines local screen recognition, desk-task assistance and in-game
 
 **Use only where automated input is authorized.** Keep the program in Preview mode if you are unsure whether automation is allowed. The example earnings above are simulated; actual results and uninterrupted operation are not guaranteed.
 
-[Requirements](#requirements) · [Installation](#installation) · [Calibration](#calibration) · [Controls](#controls) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
+[Download](#download) · [Features](#features) · [Installation](#installation) · [Calibration](#calibration) · [FAQ](#frequently-asked-questions) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
 
 ## Download
 
 Open the **Releases** tab on this GitHub repository. Download the newest FinTech Desk release ZIP under **Assets** (not GitHub's automatically generated source-code archive). Extract the entire ZIP before running anything.
+
+## Features
+
+- **FinTech desk task assistance:** recognize supported calls, emails and workstation prompts using on-screen OCR and optional local AI.
+- **Desk-only workflow:** designed to handle computer-based tasks and decline recognized requests that require leaving the workstation.
+- **Earnings dashboard:** separate estimated wages, detected task cash, current rank and wage rate, with an interactive session chart.
+- **Promotion markers:** gold chart dots highlight detected rank changes for review.
+- **Adjustable screen regions:** calibrate for different desk layouts, cameras, display resolutions and UI scales.
+- **External Windows app:** ordinary keyboard and mouse automation, with no Roblox process injection or game-file modification.
+- **Manual software updates:** download supported releases from GitHub and preserve your saved settings.
 
 ## Requirements
 
@@ -120,6 +132,28 @@ Updates are **manual**. The configured public app checks the publisher's online 
 | Unexpected input | Press F8 and review the calibration and activity log. |
 
 For bugs, use the repository's **Issues** tab if enabled, or contact the publisher. Include the app version, Windows version, what happened, and reproduction steps. Review diagnostic excerpts and screenshots before sharing; do not upload credentials, private screenshots, full logs or your personal settings.
+
+## Frequently asked questions
+
+**Does FinTech Desk work at different Southwest Florida FinTech desks?**
+
+It is designed for different workstation layouts, not a single predetermined desk. Adjust the dialog, workstation, payout, rank and wage regions for your own screen and verify them in Preview before running a session. Not every desk and game update has been independently tested.
+
+**Is FinTech Desk a TinyTask alternative?**
+
+Both use external desktop input automation. FinTech Desk additionally reads on-screen prompts with OCR, can use a local AI model for supported questions, and tracks in-game earnings and rank. It does not require editing Roblox game files or injecting code into the Roblox process.
+
+**Does this generate free money or modify my Roblox account?**
+
+No. It does not alter balances, grant currency, access your Roblox credentials or provide a guaranteed earnings rate. It estimates wages and records visible task-payment notifications. The sample earnings and anonymized bank balance in the screenshots are illustrative only.
+
+**Can I leave it unattended?**
+
+Preview mode lets you test recognition without gameplay input. If you are permitted to enable input automation, monitor its behavior and stop it immediately if recognition or actions are incorrect. Do not assume that it can run without interruption or that AFK automation is permitted by the game.
+
+**Where can I get the latest version of FinTech Desk?**
+
+Use the Releases tab on this repository and download the current supported release archive. The version shown in this guide is v2.1 (Publish). Read release notes before applying an update.
 
 ## Privacy
 
