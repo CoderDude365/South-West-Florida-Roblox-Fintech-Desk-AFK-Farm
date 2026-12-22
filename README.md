@@ -1,8 +1,8 @@
 # FinTech Desk — Southwest Florida Roblox AFK FinTech Farm
 
-**Version 2.1 · Publish** — external FinTech desk automation and an in-game earnings tracker for Southwest Florida (SWFL) on Roblox.
+**Version 2.1.1 · Publish** — external FinTech desk automation and an in-game earnings tracker for Southwest Florida (SWFL) on Roblox.
 
-Looking for a Southwest Florida AFK money farm or a FinTech macro similar to TinyTask? FinTech Desk provides screen-based task assistance, local AI question recognition, and a session dashboard that tracks estimated wages, detected task rewards and rank changes. Designed for calibrated FinTech workstations; use automation only where authorized.
+Looking for a Southwest Florida AFK money farm or a FinTech macro similar to TinyTask? FinTech Desk provides screen-based task assistance, local AI question recognition, and a session dashboard that tracks estimated wages, detected task rewards and rank changes. Designed for FinTech workstations with automatic screen-region calibration; use automation only where authorized.
 
 **External automation — no Roblox process injection.** FinTech Desk runs as a separate application outside Roblox. It reads visible screen content using OCR and sends keyboard and mouse input through Windows, similar to a desktop macro tool such as TinyTask. Unlike a fixed recorded macro, FinTech Desk can recognize on-screen prompts and track session earnings. It does not inject code into Roblox, read or modify Roblox process memory, or alter game files. External operation does not guarantee compliance with Roblox or game rules; use only where automation is authorized.
 
@@ -16,71 +16,98 @@ FinTech Desk combines local screen recognition, desk-task assistance and in-game
 
 ## Download
 
-Open the **Releases** tab on this GitHub repository. Download the newest FinTech Desk release ZIP under **Assets** (not GitHub's automatically generated source-code archive). Extract the entire ZIP before running anything.
+Open the **Releases** tab on this repository and select the latest supported version.
+
+### New users — one-click installation
+
+Download **`FinTechDesk-v2.1.1-Setup.exe`** under Assets (or the `Setup.cmd` installer if the publisher's Windows executable compiler was unavailable). Open the file, confirm setup and wait for FinTech Desk to launch. No manual ZIP extraction, separate Python installation, OCR setup, or Ollama model commands are needed on a supported Windows PC.
+
+The installer contains FinTech Desk itself. If needed, it retrieves Python, Tesseract OCR and Ollama through Windows Package Manager and downloads the local Qwen model. First setup needs internet access and may take several minutes; review Windows administrator, installer or license prompts if shown. The installer is unsigned unless the publisher signs it; only run a file from this trusted repository.
+
+**Already using FinTech Desk?** Download the corresponding `FinTechDesk-v2.1.1-Publish.zip` for the existing manual updater. Do not download GitHub's automatically generated source-code archive.
+
+### Why does Windows say “Windows protected your PC”?
+
+FinTech Desk is an independent application distributed through GitHub rather than the Microsoft Store. The setup file is not digitally code-signed by a verified publisher, so Microsoft Defender SmartScreen may identify it as an unrecognized application. New or infrequently downloaded files can trigger this reputation-based warning. This is **not, by itself, a virus detection or a guarantee that a file is safe**.
+
+FinTech Desk uses screen capture, OCR, and normal Windows mouse and keyboard input. It also installs the required dependencies via Windows Package Manager and downloads the local AI model. The application does not inject into Roblox or modify its game files.
+
+Before running any downloaded installer:
+
+- Download it directly from this repository's official Releases page, not an unofficial mirror or a message attachment.
+- Keep Microsoft Defender and SmartScreen enabled. Scan downloaded files with Windows Security.
+- If a SHA-256 checksum is published in the release assets, compare it with your downloaded installer. A matching checksum verifies that the file matches the published asset; it does not independently prove that the software is safe.
+- If Windows reports a specific threat, malware detection, or potentially unwanted application, **do not run it**. Report the exact warning to the publisher for investigation. Do not disable antivirus or add an exclusion to install it.
+
+Read Microsoft's explanation of [SmartScreen application reputation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation) and [protection from unwanted software](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/protect-your-pc-from-unwanted-software).
 
 ## Features
 
+- **One-click setup (v2.1.1):** automatically provisions missing dependencies and creates a desktop shortcut.
 - **FinTech desk task assistance:** recognize supported calls, emails and workstation prompts using on-screen OCR and optional local AI.
 - **Desk-only workflow:** designed to handle computer-based tasks and decline recognized requests that require leaving the workstation.
 - **Earnings dashboard:** separate estimated wages, detected task cash, current rank and wage rate, with an interactive session chart.
 - **Promotion markers:** gold chart dots highlight detected rank changes for review.
-- **Adjustable screen regions:** calibrate for different desk layouts, cameras, display resolutions and UI scales.
+- **Automatic calibration (new in v2.1.1):** detects the focused Roblox window, scales five preset search regions to the game client, and finds the moving purple dialogue panel. Manual calibration remains available for unusual layouts.
 - **External Windows app:** ordinary keyboard and mouse automation, with no Roblox process injection or game-file modification.
 - **Manual software updates:** download supported releases from GitHub and preserve your saved settings.
 
 ## Requirements
 
-Install these once on the Windows PC where Roblox runs.
+- Windows 10 or 11, **64-bit x64**, with Microsoft App Installer / Windows Package Manager (`winget`) available.
+- Internet access for first-time dependency downloads, the AI model, and the public version check.
+- Several GB of free storage for Ollama, the model, Python, OCR and local packages. The small Qwen model alone is approximately 398 MB; actual total download and installed size vary.
+- Roblox running on the primary display. No AI subscription or API key is required.
 
-| Requirement | What it does |
-| --- | --- |
-| Windows 10/11 PC | Runs the desktop utility and Roblox. Use the primary monitor in a fixed-size game window. |
-| [Python 3.12 or 3.11 for Windows](https://www.python.org/downloads/windows/) | Runs FinTech Desk. Include the Python launcher (`py`) when installing. |
-| [Tesseract OCR for Windows](https://tesseract-ocr.github.io/tessdoc/Installation.html) | Reads on-screen questions, task prompts, wages and rank. Install English language data. |
-| [Ollama for Windows](https://ollama.com/download) | Runs the optional local AI fallback for questions. |
-| Local model: `qwen2.5:0.5b` | The default small AI model. Setup can download it for you. |
-| Internet connection | Required to download dependencies and verify the current supported app version. AI answers use local Ollama, not an online AI account. |
-
-A dedicated graphics card is not explicitly required by FinTech Desk; local AI response speed depends on your hardware. No benchmarked minimum RAM or GPU specification is claimed.
+The installer checks for existing supported Python 3.11/3.12, Tesseract with English data and Ollama before installing anything. A dedicated GPU is not explicitly required; local model speed depends on the PC. No benchmarked minimum RAM or GPU specification is claimed.
 
 ## Installation
 
-1. Download the release ZIP and extract it to a normal folder (such as `Documents\FinTechDesk`).
-2. Install **Python 3.12 or 3.11** with the Windows launcher, **Tesseract OCR** with English data, and **Ollama**.
-3. Open Ollama and leave it running.
-4. Open your extracted FinTech Desk folder. Double-click **`Setup.bat`**. This installs the Python dependencies into the program's local virtual environment and runs a self-test.
-5. When asked to download or verify the default AI model, press **Y**. If the prompt fails, open Command Prompt and run:
+1. Download the **Setup** installer from the Releases tab.
+2. Open it, review the install location and confirm setup. Accept ordinary Windows or third-party prompts as appropriate.
+3. Wait for automatic installation and model preparation. The dashboard opens after setup completes.
+4. For subsequent sessions, open the **FinTech Desk** desktop shortcut. Installed software and the downloaded model are reused.
+5. Sit at a FinTech desk, focus Roblox, and press **F9** in Preview mode. Automatic calibration is enabled by default. Verify recognition before enabling real inputs.
 
-   ```bat
-   ollama pull qwen2.5:0.5b
-   ```
+If you already downloaded the release ZIP instead, extract the whole ZIP and double-click **Launch.bat**. It runs the same preparation routine, so separate setup commands are normally unnecessary.
 
-6. Run **`Launch.bat`**. The dashboard starts in Preview mode.
-7. Set up the five screen regions below before starting a session.
+### If automatic installation is unavailable
+
+If Windows Package Manager is missing, install or update **App Installer** from Microsoft Store. If you prefer to manage dependencies yourself, use the official [Python](https://www.python.org/downloads/windows/), [Tesseract OCR](https://tesseract-ocr.github.io/tessdoc/Installation.html), and [Ollama](https://ollama.com/download) installers. Open the desktop shortcut or Launch.bat again after completing installation. The default local AI model is `qwen2.5:0.5b`.
 
 ## Calibration
 
-**Designed to work at any FinTech workstation, not just the desk shown in the example.** When you move to another desk, adjust the five calibration rectangles in Settings to match that desk's layout and camera angle. There are no fixed desk-specific pixel coordinates you need to use. Verify the new regions in Preview mode before starting a session.
+### Automatic calibration — new in v2.1.1
 
-Open Roblox, sit at the FinTech workstation, and keep the camera and window size fixed. Position FinTech Desk where it will not cover the game's prompts or top HUD. Open **Settings**, select each region, and drag a rectangle around the corresponding target. Capture your own screen, not these example images.
+**No manual region selection is required for normal setup.** FinTech Desk automatically locates the focused Roblox client window, scales the five color-coded reference regions to that window, and searches for the moving purple question panel inside the game.
+
+1. Open Roblox on your **primary monitor**, maximize the window, and sit at any FinTech workstation.
+2. Keep the dashboard away from the game HUD and question popup.
+3. Focus Roblox and press **F9** in Preview mode. Check that the app recognizes calls, emails, rank, wage rate and task payouts. Enable real input only where authorized and after verifying recognition.
+
+The search rectangles follow changes in the game client size and position on the primary display. The wide dialogue area allows questions and answer choices to shift within the panel; the app also searches the client for the purple popup itself. Different camera angles and UI scales can still require adjustments. Nonstandard layouts, partial/off-screen windows, or game updates may prevent recognition. Auto mode waits when it cannot validate the game window.
 
 ### Color-coded calibration reference
 
 ![In-game screen with gold dialog search area, red E-hold workstation prompt region, light blue payout notification, purple rank badge, and green wage rate badge](docs/assets/calibration-regions.png)
 
-The screenshot shows the recommended **screen regions**, not a fixed set of pixel coordinates. The wide gold rectangle is intentional: email and call panels, questions and answer choices can change position or size. Make sure the entire popup fits inside this area, even when it has three answer choices. The other rectangles cover their separate HUD targets and may overlap where necessary.
+These five regions are the layout reference used for auto calibration. The exact pixels are scaled to each player's game window, and the automatic search regions include margins around the targets.
 
-| Color | Region in Settings | What to select |
+| Color | Region in Settings | What it detects |
 | --- | --- | --- |
-| 🟨 **Gold** | **Dialog** | A broad region covering all likely positions of the call/email popup, including its header, full question, all 2–3 answers and timer. |
-| 🟥 **Red** | **Workstation** | The E-hold interaction prompt (e.g. **E — Answer Call**, Open Email or the next desk action), extending up to the **Current Task Step** line where feasible. |
-| 🟦 **Light blue** | **Task payout banner** | The full top earned-cash notification area. Allow enough height to read stacked payment notices if they appear. The example shows a regular wage notification; the separate “for completing a task” notice is what counts toward task cash. |
-| 🟪 **Purple** | **Rank badge** | The current position label (e.g. **INTERN**). Leave room for longer job titles and exclude the adjacent wage rate. |
-| 🟩 **Green** | **Wage rate** | The blue rate badge (e.g. **$160/30s**), including the dollar amount and time interval. Do not select the separate bank balance. |
+| 🟨 **Gold** | **Dialog** | Broad search area for call/email question, header, all 2–3 answers and timer. The actual purple panel is detected dynamically. |
+| 🟥 **Red** | **Workstation** | E-hold interaction prompt, such as Answer Call, Open Email, and the current task step. |
+| 🟦 **Light blue** | **Task payout banner** | The top earned-cash notifications, including task cash and regular wage payments. |
+| 🟪 **Purple** | **Rank badge** | The current job title, such as INTERN. |
+| 🟩 **Green** | **Wage rate** | The blue pay-rate badge, such as $160/30s, not the separate bank balance. |
 
-**Important:** Match the regions to your own resolution, HUD and desk camera. The large gold region should include any place a question may appear; the other regions should remain reasonably tight around their target text. Open a call or email to confirm your gold region covers the entire dialogue, then verify each region in Preview mode. Increase the height of the light-blue region if stacked payout notifications extend below the sample rectangle.
+The screenshot has been anonymized: the avatar was removed, and the rank, wage, payout example and displayed balance were replaced with illustrative values. They do not represent actual earnings.
 
-Dialog and Workstation are required; the other three regions are optional but recommended for reliable income and rank statistics. Save Settings when finished. Recalibrate after changing the window size, resolution, UI scale, desk location or camera position. The example screenshot has been anonymized: the avatar was removed, and the rank, wage, payout example and displayed balance were replaced with illustrative values. They do not represent actual earnings.
+### Manual fallback (only if needed)
+
+FinTech Desk is designed for different workstation layouts, not a single specific desk. If your desk, camera, HUD scale or resolution differs too much from the reference, press **F8**, open **Settings**, and uncheck **Auto-calibrate screen regions (recommended)**. Select the five rectangles using the diagram above, keeping the complete popup inside the gold region and the other regions around their corresponding HUD labels. Save Settings and test in Preview again.
+
+Dialog and Workstation are required in manual mode; the other three are optional but recommended for reliable income and rank tracking. Previously saved regions are preserved even while using automatic mode. To return to auto, check the auto-calibration option and save.
 
 ## Controls
 
@@ -115,19 +142,19 @@ When the publisher announces a patch:
 2. Stop any session and close FinTech Desk.
 3. Run **`Apply Update.bat`** from your existing installation.
 4. Drag the new ZIP into the console window (or paste its path), then confirm the version.
-5. Run Setup again if the release notes mention new dependencies. Open Launch to use the updated version.
+5. Open Launch to use the updated version; first-run preparation checks for missing or changed dependencies.
 
-Updates are **manual**. The configured public app checks the publisher's online version policy. If your version is no longer supported, it will block new sessions and stop an active one; download the required release to continue. Updates preserve saved settings and local earnings history and back up previous program files. Only install releases you trust.
+Updates are **manual**. The configured public app checks the publisher's online version policy. If your version is no longer supported, it will block new sessions and stop an active one; download the required release to continue. Updates preserve saved settings and local earnings history and back up previous program files. On upgrading from v2.1, automatic calibration is enabled by default, and your existing manual rectangles remain saved. Only install releases you trust.
 
 ## Troubleshooting
 
 | Problem | What to check |
 | --- | --- |
-| `No runtime installed that matches 3.12` | Install Python 3.12 or 3.11 for Windows with the launcher. Open a new Command Prompt and run `py -3.12 --version` or `py -3.11 --version`. The setup script attempts both; if neither is installed, Setup cannot finish. |
-| Tesseract not found | Install Windows Tesseract with English data, then set the full executable path in Settings if needed. The usual location is `C:\Program Files\Tesseract-OCR\tesseract.exe`. |
-| Ollama not recognized / AI unavailable | Install and open Ollama, reopen Command Prompt, then run `ollama list` to verify the model. Run `ollama pull qwen2.5:0.5b` if missing. |
-| Dialog or E prompt not recognized | Recalibrate both regions in Preview mode. Ensure the game is focused and the dashboard does not cover the target. |
-| Missing task cash or incorrect rank/wages | Recalibrate the payout banner, rank text and rate badge. Some missed notifications cannot be recovered. |
+| Python not found / setup cannot start | Check that Windows Package Manager is available. Allow Python installation, then reopen the desktop shortcut or Launch.bat. Alternatively install Python 3.12/3.11 x64 from python.org. |
+| Tesseract not found | Allow automatic installation to finish, then retry Launch. If needed, install Tesseract with English data manually and configure the executable in Settings. The usual location is `C:\Program Files\Tesseract-OCR\tesseract.exe`. |
+| Ollama unavailable | Reopen Launch after allowing Ollama installation. Setup checks the loopback service and pulls the model only when missing. If needed, open Ollama from Start and retry. |
+| Dialog or E prompt not recognized | Make sure the full game window is visible on the primary monitor and the dashboard does not cover the target. Try maximizing Roblox; if needed, disable auto-calibration and use the manual fallback. |
+| Missing task cash or incorrect rank/wages | Check that the HUD and notifications are unobscured. If recognition still fails, use the manual fallback for the payout banner, rank and rate badge. Some missed notifications cannot be recovered. |
 | Version verification unavailable | Check your internet connection and the current release announcement. |
 | Unexpected input | Press F8 and review the calibration and activity log. |
 
@@ -137,7 +164,7 @@ For bugs, use the repository's **Issues** tab if enabled, or contact the publish
 
 **Does FinTech Desk work at different Southwest Florida FinTech desks?**
 
-It is designed for different workstation layouts, not a single predetermined desk. Adjust the dialog, workstation, payout, rank and wage regions for your own screen and verify them in Preview before running a session. Not every desk and game update has been independently tested.
+Yes, it is designed for different workstation layouts. v2.1.1 automatically scales its reference regions to the game window. Verify recognition in Preview; if a particular desk or camera angle is not recognized, use the optional manual calibration controls. Not every desk, resolution or game update has been independently tested.
 
 **Is FinTech Desk a TinyTask alternative?**
 
@@ -153,8 +180,8 @@ Preview mode lets you test recognition without gameplay input. If you are permit
 
 **Where can I get the latest version of FinTech Desk?**
 
-Use the Releases tab on this repository and download the current supported release archive. The version shown in this guide is v2.1 (Publish). Read release notes before applying an update.
+Use the Releases tab on this repository and download the current supported release archive. The version shown in this guide is v2.1.1 (Publish). Read release notes before applying an update.
 
 ## Privacy
 
-FinTech Desk uses local screen recognition and, when needed, sends recognized text to a local Ollama endpoint. Configured public releases retrieve a small public version policy from GitHub. Setup downloads dependencies and the optional model. The utility is not affiliated with Roblox or the game developer and does not guarantee earnings, accurate OCR, uninterrupted operation, or compliance with platform rules.
+FinTech Desk uses local screen recognition and, when needed, sends recognized text to a local Ollama endpoint. Configured public releases retrieve a small public version policy from GitHub. First-run setup downloads missing dependencies and the local model; the Ollama service may remain running in the background for subsequent launches. The utility is not affiliated with Roblox or the game developer and does not guarantee earnings, accurate OCR, uninterrupted operation, or compliance with platform rules.
