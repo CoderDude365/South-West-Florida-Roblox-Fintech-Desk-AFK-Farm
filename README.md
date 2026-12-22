@@ -48,25 +48,27 @@ A dedicated graphics card is not explicitly required by FinTech Desk; local AI r
 
 ## Calibration
 
+**Designed to work at any FinTech workstation, not just the desk shown in the example.** When you move to another desk, adjust the five calibration rectangles in Settings to match that desk's layout and camera angle. There are no fixed desk-specific pixel coordinates you need to use. Verify the new regions in Preview mode before starting a session.
+
 Open Roblox, sit at the FinTech workstation, and keep the camera and window size fixed. Position FinTech Desk where it will not cover the game's prompts or top HUD. Open **Settings**, select each region, and drag a rectangle around the corresponding target. Capture your own screen, not these example images.
 
-### 1–2. Dialog and workstation
+### Color-coded calibration reference
 
-![Pink rectangle around a complete email dialog and green rectangle around the E interaction plus Current Task Step](docs/assets/calibration-dialog-workstation.png)
+![In-game screen with gold dialog search area, red E-hold workstation prompt region, light blue payout notification, purple rank badge, and green wage rate badge](docs/assets/calibration-regions.png)
 
-### 3–5. Income, rank and wages
+The screenshot shows the recommended **screen regions**, not a fixed set of pixel coordinates. The wide gold rectangle is intentional: email and call panels, questions and answer choices can change position or size. Make sure the entire popup fits inside this area, even when it has three answer choices. The other rectangles cover their separate HUD targets and may overlap where necessary.
 
-![Gold rectangle around stacked payout notices, purple rectangle around the INTERN rank text, and cyan rectangle around the $160/30s wage rate badge](docs/assets/calibration-income-rank-wages.png)
+| Color | Region in Settings | What to select |
+| --- | --- | --- |
+| 🟨 **Gold** | **Dialog** | A broad region covering all likely positions of the call/email popup, including its header, full question, all 2–3 answers and timer. |
+| 🟥 **Red** | **Workstation** | The E-hold interaction prompt (e.g. **E — Answer Call**, Open Email or the next desk action), extending up to the **Current Task Step** line where feasible. |
+| 🟦 **Light blue** | **Task payout banner** | The full top earned-cash notification area. Allow enough height to read stacked payment notices if they appear. The example shows a regular wage notification; the separate “for completing a task” notice is what counts toward task cash. |
+| 🟪 **Purple** | **Rank badge** | The current position label (e.g. **VICE PRESIDENT**). Leave room for longer job titles and exclude the adjacent wage rate. |
+| 🟩 **Green** | **Wage rate** | The blue rate badge (e.g. **$2,586/30s**), including the dollar amount and time interval. Do not select the separate bank balance. |
 
-| Region in Settings | What to select |
-| --- | --- |
-| **Dialog** (pink) | The whole question panel, including the sender, question, all 2–3 answers and timer. Allow space for different prompt sizes. |
-| **Workstation** (green) | The E-hold action and Current Task Step, together in one rectangle where feasible. Ensure the action text is readable. |
-| **Task payout banner** (gold) | The entire area where top cash notices appear. Include stacked lines when possible. The "for completing a task" notice is tracked as task cash; wages are handled separately. |
-| **Rank badge** (purple) | Current position label, e.g. INTERN; leave room for longer titles. Avoid the adjacent wage rate and other text. |
-| **Wage rate** (cyan) | The blue rate badge, e.g. $160/30s, including the currency amount and time interval. Do not select the bank balance. |
+**Important:** Match the regions to your own resolution, HUD and desk camera. The large gold region should include any place a question may appear; the other regions should remain reasonably tight around their target text. Open a call or email to confirm your gold region covers the entire dialogue, then verify each region in Preview mode. Increase the height of the light-blue region if stacked payout notifications extend below the sample rectangle.
 
-The first two regions are required for task recognition. The other three are optional but recommended for reliable income and rank statistics. Wait for transient prompts to appear before calibrating them. Save Settings when finished, and recalibrate after changing the window size, resolution, UI scale, or camera position.
+Dialog and Workstation are required; the other three regions are optional but recommended for reliable income and rank statistics. Save Settings when finished. Recalibrate after changing the window size, resolution, UI scale, desk location or camera position. The example screenshot has been edited to remove the avatar.
 
 ## Controls
 
