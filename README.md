@@ -1,6 +1,8 @@
 # FinTech Desk
 
-**Version 2.1 · Publish** — a Windows desktop utility for the FinTech workstation in Southwest Florida on Roblox.
+**Version 2.1 · Publish** — an external Windows desktop utility for the FinTech workstation in Southwest Florida on Roblox.
+
+**External automation — no Roblox process injection.** FinTech Desk runs as a separate application outside Roblox. It reads visible screen content using OCR and sends keyboard and mouse input through Windows, similar to a desktop macro tool such as TinyTask. Unlike a fixed recorded macro, FinTech Desk can recognize on-screen prompts and track session earnings. It does not inject code into Roblox, read or modify Roblox process memory, or alter game files. External operation does not guarantee compliance with Roblox or game rules; use only where automation is authorized.
 
 ![FinTech Desk dashboard and expanded earnings chart with sample earnings and glowing rank-change markers](docs/assets/dashboard-preview.png)
 
