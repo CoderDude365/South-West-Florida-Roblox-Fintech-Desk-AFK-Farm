@@ -63,12 +63,12 @@ The screenshot shows the recommended **screen regions**, not a fixed set of pixe
 | 🟨 **Gold** | **Dialog** | A broad region covering all likely positions of the call/email popup, including its header, full question, all 2–3 answers and timer. |
 | 🟥 **Red** | **Workstation** | The E-hold interaction prompt (e.g. **E — Answer Call**, Open Email or the next desk action), extending up to the **Current Task Step** line where feasible. |
 | 🟦 **Light blue** | **Task payout banner** | The full top earned-cash notification area. Allow enough height to read stacked payment notices if they appear. The example shows a regular wage notification; the separate “for completing a task” notice is what counts toward task cash. |
-| 🟪 **Purple** | **Rank badge** | The current position label (e.g. **VICE PRESIDENT**). Leave room for longer job titles and exclude the adjacent wage rate. |
-| 🟩 **Green** | **Wage rate** | The blue rate badge (e.g. **$2,586/30s**), including the dollar amount and time interval. Do not select the separate bank balance. |
+| 🟪 **Purple** | **Rank badge** | The current position label (e.g. **INTERN**). Leave room for longer job titles and exclude the adjacent wage rate. |
+| 🟩 **Green** | **Wage rate** | The blue rate badge (e.g. **$160/30s**), including the dollar amount and time interval. Do not select the separate bank balance. |
 
 **Important:** Match the regions to your own resolution, HUD and desk camera. The large gold region should include any place a question may appear; the other regions should remain reasonably tight around their target text. Open a call or email to confirm your gold region covers the entire dialogue, then verify each region in Preview mode. Increase the height of the light-blue region if stacked payout notifications extend below the sample rectangle.
 
-Dialog and Workstation are required; the other three regions are optional but recommended for reliable income and rank statistics. Save Settings when finished. Recalibrate after changing the window size, resolution, UI scale, desk location or camera position. The example screenshot has been edited to remove the avatar.
+Dialog and Workstation are required; the other three regions are optional but recommended for reliable income and rank statistics. Save Settings when finished. Recalibrate after changing the window size, resolution, UI scale, desk location or camera position. The example screenshot has been anonymized: the avatar was removed, and the rank, wage, payout example and displayed balance were replaced with illustrative values. They do not represent actual earnings.
 
 ## Controls
 
