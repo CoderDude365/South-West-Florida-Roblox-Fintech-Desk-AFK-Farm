@@ -1,6 +1,6 @@
 # FinTech Desk · Southwest Florida Roblox
 
-**v2.1.4 · Windows 10/11 x64**  
+**v2.1.5 · Windows 10/11 x64**  
 [Get started](#get-started) · [What's new](#whats-new-in-v214) · [Examples](#prompt-examples) · [Calibration](#calibration) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
 
 FinTech Desk is an external Windows macro for the FinTech job in Southwest Florida (SWFL) on Roblox. It recognizes desk prompts, answers supported calls and emails, and tracks in-game payouts and rank changes.
@@ -15,13 +15,13 @@ Like TinyTask, FinTech Desk sends keyboard and mouse input through Windows. It u
 
 ## Get started
 
-Open **Releases** on this repository and find **v2.1.4**. Expand **Assets** and choose the file for your situation. Skip GitHub’s automatic source code archives.
+Open **Releases** on this repository and find **v2.1.5**. Expand **Assets** and choose the file for your situation. Skip GitHub’s automatic source code archives.
 
 | Situation | File to use |
 | --- | --- |
 | First installation | The Windows installer ending in `Setup.exe`, or `Setup.cmd` if offered instead |
 | Updating from an older version | The published ZIP ending in `Publish.zip`. Keep it zipped for [Updates](#updates). |
-| Already running v2.1.4 or newer | The updater rejects equal or older versions. See [Updates](#updates) for a separate installation. |
+| Already running v2.1.5 or newer | The updater rejects equal or older versions. See [Updates](#updates) for a separate installation. |
 
 **Requirements** · Windows 10 or 11 x64, Windows Package Manager (WinGet), several GB of free space, internet access for downloads and version checks, and Roblox on your primary display. No AI subscription or API key is needed.
 
@@ -37,7 +37,7 @@ An unfamiliar installer can trigger a Microsoft Defender SmartScreen reputation 
 
 </details>
 
-## What's new in v2.1.4
+## What's new in v2.1.5
 
 - **Faster E prompts.** The app looks beside the E icon first while a wider scan runs in the background. When a call or email opens, the app can release E as soon as the answer buttons appear.
 - **Faster familiar answers.** Local rules handle 17 question families and common shortcuts such as Ctrl+C. Ollama checks unfamiliar questions in the background.
