@@ -1,15 +1,13 @@
 # FinTech Desk · Southwest Florida Roblox
 
 **v2.1.4 · Windows 10/11 x64**  
-[Get started](#get-started) · [What's new](#whats-new-in-v214) · [Calibration](#calibration) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
+[Get started](#get-started) · [What's new](#whats-new-in-v214) · [Examples](#prompt-examples) · [Calibration](#calibration) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
 
 FinTech Desk is an external Windows macro for the FinTech job in Southwest Florida (SWFL) on Roblox. It recognizes desk prompts, answers supported calls and emails, and tracks in-game payouts and rank changes.
 
-<p align="center">
-  <img src="docs/assets/dashboard-preview.png" width="360" alt="Example FinTech Desk dashboard with rank, wages, task cash and an earnings chart">
-  <br>
-  <sub>Dashboard preview · Illustrative earnings</sub>
-</p>
+![Example Intern dashboard. Three work payments of $160 and two task rewards of $330 total $1,140.](./fintech-dash.png)
+
+*Illustrated session with sample amounts. The tracker counts new payout banners. It never adds the bank balance or multiplies the displayed pay rate by time.*
 
 Like TinyTask, FinTech Desk sends keyboard and mouse input through Windows. It uses optical character recognition (OCR) to read what’s visible on your screen and choose an action. It runs separately from Roblox, without injecting code, accessing game memory or modifying game files.
 
@@ -46,13 +44,23 @@ An unfamiliar installer can trigger a Microsoft Defender SmartScreen reputation 
 - **Better button recognition.** A second pass helps locate faint rows. The app checks the visible choices again before clicking and discards stale answers when the options change.
 - **Desk-only tasks.** The app looks for an appropriate refusal when it recognizes printing, shredding or upstairs errands. It skips a click if it cannot verify the answer.
 
-All 26 offline tests passed, including shuffled choices and eight simulated hours of payout events. Live response times vary. The simulation tested counting logic, not uninterrupted gameplay.
+All 26 offline tests passed, including shuffled choices and eight simulated hours of payout events. Live response times vary. The simulation tested counting logic. Uninterrupted gameplay remains unverified.
+
+## Prompt examples
+
+When **E · Answer Call** appears, the app checks the icon and label together. Once the purple panel opens, it matches the answer text to the visible buttons. The correct row can change.
+
+![Two illustrated examples. Choose Ctrl+C to copy highlighted text and decline the print request in desk-only mode.](./fintech-examples.png)
+
+For a copy question, **Press Ctrl+C** is the button to select. For a print request, **Nah** keeps the session at the desk. The mint highlights are annotations for this guide.
 
 ## Calibration
 
 Start with **Auto-calibrate screen regions** enabled. It scales the search areas to the focused game window and looks for the moving purple dialogue. You can use different FinTech desks. Camera angle, display scaling and game updates can change where prompts appear.
 
-![Anonymized workstation screenshot showing the dialogue, E prompt, payout banner, rank and unused wage badge regions](docs/assets/calibration-regions.png)
+**Workstation example** · The red box covers the E prompt. The larger gold box leaves room for the question to move. Select the image to zoom in.
+
+![Anonymized workstation screenshot showing the dialogue, E prompt, payout banner, rank and unused wage badge regions](./fintech-regions.png)
 
 | Guide | What to include |
 | --- | --- |
