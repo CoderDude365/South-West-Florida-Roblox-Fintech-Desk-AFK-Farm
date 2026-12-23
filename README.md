@@ -1,6 +1,6 @@
 # FinTech Desk — Southwest Florida Roblox AFK FinTech Farm
 
-**Version 2.1.1 · Publish** — external FinTech desk automation and an in-game earnings tracker for Southwest Florida (SWFL) on Roblox.
+**Version 2.1.2 · Publish** — external FinTech desk automation and an in-game earnings tracker for Southwest Florida (SWFL) on Roblox.
 
 Looking for a Southwest Florida AFK money farm or a FinTech macro similar to TinyTask? FinTech Desk provides screen-based task assistance, local AI question recognition, and a session dashboard that tracks estimated wages, detected task rewards and rank changes. Designed for FinTech workstations with automatic screen-region calibration; use automation only where authorized.
 
@@ -20,11 +20,11 @@ Open the **Releases** tab on this repository and select the latest supported ver
 
 ### New users — one-click installation
 
-Download **`FinTechDesk-v2.1.1-Setup.exe`** under Assets (or the `Setup.cmd` installer if the publisher's Windows executable compiler was unavailable). Open the file, confirm setup and wait for FinTech Desk to launch. No manual ZIP extraction, separate Python installation, OCR setup, or Ollama model commands are needed on a supported Windows PC.
+Download **`FinTechDesk-v2.1.2-Setup.exe`** under Assets (or the `Setup.cmd` installer if the publisher's Windows executable compiler was unavailable). Open the file, confirm setup and wait for FinTech Desk to launch. No manual ZIP extraction, separate Python installation, OCR setup, or Ollama model commands are needed on a supported Windows PC.
 
 The installer contains FinTech Desk itself. If needed, it retrieves Python, Tesseract OCR and Ollama through Windows Package Manager and downloads the local Qwen model. First setup needs internet access and may take several minutes; review Windows administrator, installer or license prompts if shown. The installer is unsigned unless the publisher signs it; only run a file from this trusted repository.
 
-**Already using FinTech Desk?** Download the corresponding `FinTechDesk-v2.1.1-Publish.zip` for the existing manual updater. Do not download GitHub's automatically generated source-code archive.
+**Already using FinTech Desk?** Download the corresponding `FinTechDesk-v2.1.2-Publish.zip` for the existing manual updater. Do not download GitHub's automatically generated source-code archive.
 
 ### Why does Windows say “Windows protected your PC”?
 
@@ -43,6 +43,7 @@ Read Microsoft's explanation of [SmartScreen application reputation](https://lea
 
 ## Features
 
+- **Memory-first answer engine (new in v2.1.2):** a 16-question-type local bank, built-in keyboard shortcuts, quicker popup confirmation, and local AI only for unfamiliar questions.
 - **One-click setup (v2.1.1):** automatically provisions missing dependencies and creates a desktop shortcut.
 - **FinTech desk task assistance:** recognize supported calls, emails and workstation prompts using on-screen OCR and optional local AI.
 - **Desk-only workflow:** designed to handle computer-based tasks and decline recognized requests that require leaving the workstation.
@@ -51,6 +52,12 @@ Read Microsoft's explanation of [SmartScreen application reputation](https://lea
 - **Automatic calibration (new in v2.1.1):** detects the focused Roblox window, scales five preset search regions to the game client, and finds the moving purple dialogue panel. Manual calibration remains available for unusual layouts.
 - **External Windows app:** ordinary keyboard and mouse automation, with no Roblox process injection or game-file modification.
 - **Manual software updates:** download supported releases from GitHub and preserve your saved settings.
+
+### Response speed
+
+The v2.1.2 decision engine first checks a built-in question bank containing 16 question types captured during gameplay. It matches the question and visible answer text rather than the sender or button position, handles common OCR mistakes, and immediately declines recognizable off-desk tasks using a visible refusal. Familiar questions are resolved locally rather than waiting for Ollama, including copy/paste, cut, undo/redo, save, select all, window-switching and other recognized shortcuts. A known answer may be selected when its button and question match but an unrelated distractor is unreadable. Screen recognition is still needed; the dashboard displays Memory, Local, Cache or AI for the decision source. A freshly verified exact popup may reuse its previous OCR results; changed popups are read again. Optional HUD recognition is deprioritized briefly while a question is visible, so rank and earnings may update a little later. The physical-errand refusal and visible-button checks remain active.
+
+Keep the default local AI model available for unfamiliar questions. Actual end-to-end response time depends on the PC, screen recognition, game UI, and model inference. No guaranteed time or accuracy is claimed.
 
 ## Requirements
 
@@ -180,7 +187,7 @@ Preview mode lets you test recognition without gameplay input. If you are permit
 
 **Where can I get the latest version of FinTech Desk?**
 
-Use the Releases tab on this repository and download the current supported release archive. The version shown in this guide is v2.1.1 (Publish). Read release notes before applying an update.
+Use the Releases tab on this repository and download the current supported release archive. The version shown in this guide is v2.1.2 (Publish). Read release notes before applying an update.
 
 ## Privacy
 
